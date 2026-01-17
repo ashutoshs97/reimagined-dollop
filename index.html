@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ranthambore National Park | Luxury Safari Experience</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#D97706", // Gold/Amber accent
+                        "primary-hover": "#B45309",
+                        "background-light": "#FDFBF7", // Warm off-white, paper-like
+                        "background-dark": "#1C1917", // Stone-900, warm charcoal
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#292524", // Stone-800
+                        "text-main-light": "#1C1917",
+                        "text-main-dark": "#F5F5F4",
+                        "forest-green": "#14532D", // Deep green for accents
+                    },
+                    fontFamily: {
+                        display: ["Playfair Display", "serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                        'xl': "1rem",
+                        '2xl': "1.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style>.hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .text-shadow {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-main-light dark:text-text-main-dark font-body antialiased transition-colors duration-300">
+<nav class="fixed w-full z-50 transition-all duration-300 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-200 dark:border-stone-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<div class="flex-shrink-0 flex items-center">
+<span class="font-display font-bold text-2xl tracking-wider text-forest-green dark:text-primary">
+                        RANTHAMBORE
+                    </span>
+</div>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="text-sm uppercase tracking-widest hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm uppercase tracking-widest hover:text-primary transition-colors" href="#">Safari Booking</a>
+<a class="text-sm uppercase tracking-widest hover:text-primary transition-colors" href="#">Hotels</a>
+<a class="text-sm uppercase tracking-widest hover:text-primary transition-colors" href="#">Packages</a>
+<a class="px-6 py-2 bg-primary text-white rounded-full font-medium hover:bg-primary-hover transition-all transform hover:-translate-y-0.5 shadow-lg" href="#">
+                        Book Safari
+                    </a>
+</div>
+<div class="md:hidden flex items-center">
+<button class="text-gray-600 dark:text-gray-300 hover:text-primary">
+<span class="material-icons">menu</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<header class="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Tiger walking in the jungle" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRDoS3l17B6M9fwLGSkdGsfz3llHmEKkZKpvQKUgzetcH61uD44AesNSugK3gNw5J-F-Cns6vNF5XSTZxq6IyjGfFX5HvGLQ4axbHXR5rFkGQC_X9XDKtP8Mi87wy3UxjyBkBd5hDuKRs0BULdzgAqkNII8qvXx4sHSJ1d4_EFrcFh_DChhnDTF3MUyByfACOD1dpRUmiMD9mekx4n_ySZ8fJXVZbZlk6BUPE75lBIYcJO1C5s4m9Ay-tN-CTx_QHa3BhdRLPK20hT"/>
+<div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-background-light dark:to-background-dark"></div>
+</div>
+<div class="relative z-10 text-center px-4 max-w-5xl mx-auto mt-16">
+<p class="text-primary font-medium tracking-[0.2em] uppercase mb-4 animate-fade-in-up">Welcome to the Land of Kings</p>
+<h1 class="font-display text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 text-shadow leading-tight">
+                Ranthambore <br/> <span class="italic font-light">National Park</span>
+</h1>
+<p class="text-gray-200 text-lg md:text-xl max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                Experience the thrill of the wild in one of India's largest and most renowned national parks. Home to the majestic Royal Bengal Tiger.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a class="px-8 py-4 bg-primary text-white text-lg font-medium rounded hover:bg-primary-hover transition-all shadow-xl hover:shadow-2xl transform hover:-translate-y-1" href="#booking">
+                    Book Gypsy Safari
+                </a>
+<a class="px-8 py-4 bg-white/10 backdrop-blur-sm border border-white/30 text-white text-lg font-medium rounded hover:bg-white/20 transition-all" href="#learn-more">
+                    Explore Packages
+                </a>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce text-white/70">
+<span class="material-icons text-4xl">keyboard_arrow_down</span>
+</div>
+</header>
+<section class="py-16 md:py-24 px-4 bg-background-light dark:bg-background-dark">
+<div class="max-w-4xl mx-auto text-center">
+<span class="material-icons text-4xl text-primary mb-4">forest</span>
+<p class="text-lg md:text-2xl font-display leading-relaxed text-gray-600 dark:text-gray-300 italic">
+                "Operated by Jungle Safari India, we're a private tour company dedicated to creating personalized travel experiences. We take care of every detail so you can simply enjoy your adventure."
+            </p>
+<div class="h-1 w-24 bg-primary mx-auto mt-8 rounded-full"></div>
+</div>
+</section>
+<section class="py-12 px-4 max-w-7xl mx-auto">
+<div class="flex items-center justify-center mb-12">
+<div class="h-px bg-gray-300 dark:bg-stone-700 w-16 md:w-32"></div>
+<h2 class="mx-4 font-display text-3xl md:text-4xl font-bold text-center dark:text-white">Our Premier Services</h2>
+<div class="h-px bg-gray-300 dark:bg-stone-700 w-16 md:w-32"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="group relative h-[400px] rounded-2xl overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl transition-all duration-500">
+<img alt="Jeep Safari" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU5mleJudkCNBjERZKFhnrYV8V3DuBXADm9QB5cKAIkvMPZdMQCF75XDZEERuqIiWzXx2hq0XMMISqVL51da2IymfmhF6TmakmHtsJmfW1O2gyt67zB7lIqi3Sfq6txsDgnrQwiUtRydlBfsLpfnP8_G4v4z_qlNHGORtq1VEbVIxRg5urCTfteAxvganJpeVkfTVR-Qgk9aJvbIK2i9oRcr4IPI0HUjUDeevdUYCeAQmQDDUg5SRpU9Svj68D7WLvOJ1Vo4M6edoR"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<div class="bg-primary/20 w-12 h-12 rounded-full flex items-center justify-center mb-3 backdrop-blur-md">
+<span class="material-icons text-primary text-xl">directions_car</span>
+</div>
+<h3 class="text-white font-display text-2xl font-bold mb-2">Jeep Safari</h3>
+<p class="text-gray-300 text-sm mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">Private gypsy booking for 6 people offering the best wildlife sighting.</p>
+<span class="text-primary font-medium uppercase text-sm tracking-wider flex items-center gap-2">Book Now <span class="material-icons text-sm">arrow_forward</span></span>
+</div>
+</div>
+<div class="group relative h-[400px] rounded-2xl overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl transition-all duration-500">
+<img alt="Chambal Safari" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXf8E7xq2DW2Yc6lzm5EvrMJpA0-l9kJPUjK3RJ57zrIQnnhAjsbHJkS4dBG4q7iCQ6a2Xf59I90L9Abn-CkmjI2huYV2orXbQweIIUtt33ILHxHFZP6Py86smcdsesR2m0PNtax1iUD8mrSvkhh6hlHczB8ZBU4FOd1zjB28smnJWqnK3vAd1lgUtyOrc3aMJ-V1br8ksEiIYYBnQX9CksD2Dh7RB2v8-LWJaTSGdUFcm-yoxEflGqhwhOrMg_t07-M7_6X90kQU6"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<div class="bg-primary/20 w-12 h-12 rounded-full flex items-center justify-center mb-3 backdrop-blur-md">
+<span class="material-icons text-primary text-xl">rowing</span>
+</div>
+<h3 class="text-white font-display text-2xl font-bold mb-2">Chambal Safari</h3>
+<p class="text-gray-300 text-sm mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">Boat safari on the Chambal river to spot Gharials and birds.</p>
+<span class="text-primary font-medium uppercase text-sm tracking-wider flex items-center gap-2">Book Now <span class="material-icons text-sm">arrow_forward</span></span>
+</div>
+</div>
+<div class="group relative h-[400px] rounded-2xl overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl transition-all duration-500">
+<img alt="Hotels" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCulsOMIb1wH5J31g2Mjupu0LDh1bp9r3C5S6XXpRmaUoP8Vd5NpPeLggvNMCU0c2Fk3hbvfbW9Jtwa1C3Y_e0LLzAh6DBoA-MbVppu_pa6Ed210psKdSL_zWXarN5YqoWmkAy4L2GSmIUs9ZUn-YxrOYosUyWL1pD4IR-MvSJ7ByjL0DVsYxp-WTdYlR1spQWAJLfCQseTvcVEeTDQ2tPjc_uYM_ru54U8yxqzq4cNQ5tRFiOX-OosZps0YXCXzt30BVBnpZ03Yvcp"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<div class="bg-primary/20 w-12 h-12 rounded-full flex items-center justify-center mb-3 backdrop-blur-md">
+<span class="material-icons text-primary text-xl">hotel</span>
+</div>
+<h3 class="text-white font-display text-2xl font-bold mb-2">Luxury Hotels</h3>
+<p class="text-gray-300 text-sm mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">Stay in heritage resorts and luxury tents near the park.</p>
+<span class="text-primary font-medium uppercase text-sm tracking-wider flex items-center gap-2">View Hotels <span class="material-icons text-sm">arrow_forward</span></span>
+</div>
+</div>
+<div class="group relative h-[400px] rounded-2xl overflow-hidden cursor-pointer shadow-lg hover:shadow-2xl transition-all duration-500">
+<img alt="Packages" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8hAWzykG3ESlDThlJA0wM1toxpHz3E0BKK-7csovG7c5GRvJYCxsSRd0kjR-iLAwsdcCtfc7u0eQJCgRFdsJXVMZ8GWVoKzD4pTr9lFLM-iQar9J4cK2v-zl6mlkKWYwP6-hjawogeYNDqRbi9e7cEkiqx7hNIWJoKKqF7kmuviHRFliR8J6rPqmZq4yqBjcx4pvv7v7azo7VSDpX37Aw8flfuIm5ndw42d8AUzL_xah5Ye4VLS1xw2jQTE6Qx64KU59-2RsmVkk9"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 right-0 p-6 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+<div class="bg-primary/20 w-12 h-12 rounded-full flex items-center justify-center mb-3 backdrop-blur-md">
+<span class="material-icons text-primary text-xl">inventory_2</span>
+</div>
+<h3 class="text-white font-display text-2xl font-bold mb-2">Tour Packages</h3>
+<p class="text-gray-300 text-sm mb-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">Curated itineraries including transfers, stay, and safari.</p>
+<span class="text-primary font-medium uppercase text-sm tracking-wider flex items-center gap-2">View Packages <span class="material-icons text-sm">arrow_forward</span></span>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 bg-surface-light dark:bg-surface-dark my-12 shadow-inner">
+<div class="max-w-7xl mx-auto px-4">
+<div class="text-center mb-12">
+<h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-2">Park Dashboard</h2>
+<p class="text-gray-500 dark:text-gray-400">Essential statistics and information about Ranthambore</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-1 bg-white dark:bg-background-dark p-8 rounded-2xl shadow-lg border-l-4 border-primary">
+<div class="flex items-start justify-between mb-6">
+<div>
+<p class="text-sm font-bold text-gray-400 uppercase tracking-wider">Total Area</p>
+<h3 class="text-4xl font-bold text-gray-900 dark:text-white mt-1">1,334 <span class="text-lg text-gray-500 font-normal">km²</span></h3>
+</div>
+<span class="material-icons text-4xl text-primary/50">map</span>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between py-2 border-b border-gray-100 dark:border-stone-700">
+<span class="text-gray-600 dark:text-gray-300">Core Area</span>
+<span class="font-semibold dark:text-white">392 km²</span>
+</div>
+<div class="flex items-center justify-between py-2 border-b border-gray-100 dark:border-stone-700">
+<span class="text-gray-600 dark:text-gray-300">Buffer Zone</span>
+<span class="font-semibold dark:text-white">942 km²</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-xl flex items-center gap-4 border border-gray-200 dark:border-stone-700">
+<div class="w-12 h-12 rounded-full bg-green-100 dark:bg-green-900/30 flex items-center justify-center text-forest-green dark:text-green-400">
+<span class="material-icons">landscape</span>
+</div>
+<div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Safari Zones</p>
+<p class="text-xl font-bold dark:text-white">10 Total Zones</p>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-xl flex items-center gap-4 border border-gray-200 dark:border-stone-700">
+<div class="w-12 h-12 rounded-full bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-primary">
+<span class="material-icons">pets</span>
+</div>
+<div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Major Fauna</p>
+<p class="text-xl font-bold dark:text-white">Tiger, Leopard, Sloth Bear</p>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-xl flex items-center gap-4 border border-gray-200 dark:border-stone-700">
+<div class="w-12 h-12 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600 dark:text-blue-400">
+<span class="material-icons">train</span>
+</div>
+<div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Nearest Station</p>
+<p class="text-xl font-bold dark:text-white">Sawai Madhopur</p>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-xl flex items-center gap-4 border border-gray-200 dark:border-stone-700">
+<div class="w-12 h-12 rounded-full bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center text-purple-600 dark:text-purple-400">
+<span class="material-icons">calendar_month</span>
+</div>
+<div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Best Time</p>
+<p class="text-xl font-bold dark:text-white">Oct to June</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-4 max-w-7xl mx-auto">
+<div class="flex items-center justify-center mb-16">
+<div class="h-px bg-gray-300 dark:bg-stone-700 w-16 md:w-32"></div>
+<h2 class="mx-4 font-display text-3xl md:text-4xl font-bold text-center text-gray-900 dark:text-white">Things To Do</h2>
+<div class="h-px bg-gray-300 dark:bg-stone-700 w-16 md:w-32"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="group relative h-[450px] rounded-2xl overflow-hidden cursor-pointer shadow-xl">
+<img alt="Wildlife Photography" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvCL-A-jzXiZ5cY-YURr-tWXBrbZyUnhCkdcPmwMJJD-ADUMPw-98DFO_tkMNX7WMIDeEsUCcT_mA5frKCIweDes9s7B1DncvmMqiQT60SQ3x0CQlk6siaWbE5v79WQHbglDtkKdveniM0QbqPPEWafiSA4gkQbb1q4eBTBp-YhSpGL9HVkjNEH3dc5S24GpJBfXEOZp4bmM0ehnsAf0WHKe6IcgzijqU4hQztxWuvnlmL6N1ho2H063CkbiE1jOWFGNlyxCrc_kYE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 right-0 p-8 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
+<span class="text-primary font-medium tracking-widest text-xs uppercase mb-2 block">Experience</span>
+<h3 class="text-white font-display text-3xl font-bold mb-3">Wildlife Photography</h3>
+<p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 leading-relaxed">
+                    Capture the raw beauty of tigers and diverse fauna in their natural habitat with guided tours.
+                </p>
+</div>
+</div>
+<div class="group relative h-[450px] rounded-2xl overflow-hidden cursor-pointer shadow-xl">
+<img alt="Fort Excursion" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNODjb7f2yZAnndeFFMFL0tx2nNkB8KSzVLUsl22USVBDgh5eSF-ydcXXYLHftjC63qyKburPbZp39W0yQ7pZp_YeKyIchMIqYMNaU-zklTJn59jyywIDGh-hGLm4mqzMNMS6i4cASd7loBNmapruabxDjgd1eF4nWqktnHt2SuEzej5hee35-6Hi_zd7SF870WYJlqd2QNfUhapnjpIVgWFMa6UkM4ghS3iPcoV_0Ze7TdUaPPIE6qGPokXsNU-JCHuOdojESmMbF"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 right-0 p-8 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
+<span class="text-primary font-medium tracking-widest text-xs uppercase mb-2 block">Heritage</span>
+<h3 class="text-white font-display text-3xl font-bold mb-3">Fort Excursion</h3>
+<p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 leading-relaxed">
+                    Explore the ancient Ranthambore Fort, a UNESCO World Heritage site standing since the 10th century.
+                </p>
+</div>
+</div>
+<div class="group relative h-[450px] rounded-2xl overflow-hidden cursor-pointer shadow-xl">
+<img alt="Nature Walks" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzSLS44ySng6mLhoriKrNnSi2YX6aJyoq54MjMxPivJcUvPNB7OnK3gHlZA-b55PYgA6VCgoV3Qf8xS14sXGN6DJgnIfwqZNuctNhHfvDjhdSf0iHumVLQBE78MXYuFFSg7dKpKQevInt7Wbt0MieI8kMdBeHLLAnf82fH2XtIvY5jBy-kVABmTdbW-lhLlDbFXB6YSDKMNqezkQr8vv1GKnBGefvpELZDnk1nlYtEZzrJ_vTr_TZJrDt5ERtBHVFu_7oKbvlTQprG"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 right-0 p-8 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
+<span class="text-primary font-medium tracking-widest text-xs uppercase mb-2 block">Adventure</span>
+<h3 class="text-white font-display text-3xl font-bold mb-3">Nature Walks</h3>
+<p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 leading-relaxed">
+                    Guided walking trails in the buffer zones to observe birdlife and smaller mammals up close.
+                </p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 overflow-hidden">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+<div class="relative mb-12 lg:mb-0">
+<div class="absolute -top-4 -left-4 w-24 h-24 bg-primary/20 rounded-full blur-xl"></div>
+<div class="absolute -bottom-4 -right-4 w-32 h-32 bg-forest-green/20 rounded-full blur-xl"></div>
+<img alt="Majestic Tiger Walking" class="relative rounded-2xl shadow-2xl w-full z-10 rotate-1 hover:rotate-0 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE9ClS_9oyoWoGtG9Lg_2BuKaty0crgW2Mlxa7ZFfpEU5fDLzrCa43EFj1gVvRkAe34rcrs3ZzbyF6GLZ5jsUEFNUGa2wM2n5qrjwziqH9pVjh_GA2NL5qmCDM3OF_VXHcIPC88PJ2n66Nlksu_7RsD_qEG1v3v2D6Obht5rWIs-VKse0Pjdi-7iYUYMHxXsJXeehfB0vLmfgweRWGYl56g-jzBmbnUMTftYI_Kw_gFCNVV9-GQvv7fY_j9vbSi8kJ_4kStSuiLs5d"/>
+<div class="absolute -bottom-6 -right-2 md:right-10 z-20 bg-white dark:bg-surface-dark p-6 rounded-xl shadow-xl max-w-xs border border-gray-100 dark:border-stone-700">
+<p class="font-display italic text-gray-800 dark:text-gray-200">"The tiger is not just an animal, it is a symbol of our wild heritage."</p>
+</div>
+</div>
+<div>
+<h2 class="font-display text-4xl font-bold text-gray-900 dark:text-white mb-6">
+                        Wildlife Sanctuary to <br/>
+<span class="text-primary">National Heritage</span>
+</h2>
+<p class="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                        Ranthambore National Park is a scenic wild place in Rajasthan that is famous among people because of its huge population of Bengal Tigers. This is one of the largest and oldest national parks in Northern India and people come here to see different plants and animals.
+                    </p>
+<p class="text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
+                        Not only tigers, but this park is also a home for leopards, sloth bears, hyenas, wild boars, sambar deer, and chital among others. Birdwatchers can also come to this huge park for birding as this park is home to almost 300 species.
+                    </p>
+<div class="grid grid-cols-3 gap-6 mb-8">
+<div class="text-center p-4 bg-white dark:bg-surface-dark rounded-lg shadow-sm border border-gray-100 dark:border-stone-700 hover:-translate-y-1 transition-transform">
+<span class="block text-3xl font-bold text-primary mb-1">80+</span>
+<span class="text-xs uppercase tracking-wide text-gray-500">Tigers</span>
+</div>
+<div class="text-center p-4 bg-white dark:bg-surface-dark rounded-lg shadow-sm border border-gray-100 dark:border-stone-700 hover:-translate-y-1 transition-transform">
+<span class="block text-3xl font-bold text-primary mb-1">300+</span>
+<span class="text-xs uppercase tracking-wide text-gray-500">Bird Species</span>
+</div>
+<div class="text-center p-4 bg-white dark:bg-surface-dark rounded-lg shadow-sm border border-gray-100 dark:border-stone-700 hover:-translate-y-1 transition-transform">
+<span class="block text-3xl font-bold text-primary mb-1">10th</span>
+<span class="text-xs uppercase tracking-wide text-gray-500">Century Fort</span>
+</div>
+</div>
+<a class="inline-flex items-center text-primary font-medium hover:text-primary-hover transition-colors" href="#">
+                        Read full history <span class="material-icons ml-2 text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-gray-900 text-white overflow-hidden relative">
+<div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/wood-pattern.png')]"></div>
+<div class="max-w-7xl mx-auto px-4 relative z-10">
+<div class="flex justify-between items-end mb-12">
+<div>
+<span class="text-primary font-bold tracking-widest uppercase text-sm mb-2 block">Gallery</span>
+<h2 class="font-display text-4xl font-bold">Captured Moments</h2>
+</div>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-full border border-gray-600 flex items-center justify-center hover:bg-primary hover:border-primary transition-colors">
+<span class="material-icons">arrow_back</span>
+</button>
+<button class="w-10 h-10 rounded-full border border-gray-600 flex items-center justify-center hover:bg-primary hover:border-primary transition-colors">
+<span class="material-icons">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex overflow-x-auto gap-6 pb-8 hide-scrollbar snap-x">
+<div class="snap-start flex-shrink-0 w-80 md:w-96 relative group rounded-xl overflow-hidden aspect-[3/4]">
+<img alt="Tiger Portrait" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvCL-A-jzXiZ5cY-YURr-tWXBrbZyUnhCkdcPmwMJJD-ADUMPw-98DFO_tkMNX7WMIDeEsUCcT_mA5frKCIweDes9s7B1DncvmMqiQT60SQ3x0CQlk6siaWbE5v79WQHbglDtkKdveniM0QbqPPEWafiSA4gkQbb1q4eBTBp-YhSpGL9HVkjNEH3dc5S24GpJBfXEOZp4bmM0ehnsAf0WHKe6IcgzijqU4hQztxWuvnlmL6N1ho2H063CkbiE1jOWFGNlyxCrc_kYE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-6 left-6">
+<p class="text-lg font-display font-semibold">The Royal Gaze</p>
+<p class="text-sm text-gray-300">Zone 3</p>
+</div>
+</div>
+<div class="snap-start flex-shrink-0 w-80 md:w-96 relative group rounded-xl overflow-hidden aspect-[3/4]">
+<img alt="Spotted Deer" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc2VfSiWZM-7Km35MNNEmt8PVB8mtV1OcFYddh6zuYXZfTb-TZUnX7T_vuMz-OY21tHyTTrU6YmBBZk3TVWM5AVdn3VP5B5ehzyp74DD7T7imaZ4qy8-CHCZAUeeLKyORRmUpu8g-qeaRQo1A5Um2J_gKap7yXyArXjc3ZUPnpsFO-k_ekG2KGuqc8NftdKkmfzfw4VPvdYtIuzrO4ZqXJTfM1LhtpZuRGnMpkwdAPPkrI4quXdy_WhqvrEP0K8qqv-Jy3vRZqgdoX"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-6 left-6">
+<p class="text-lg font-display font-semibold">Morning Grazing</p>
+<p class="text-sm text-gray-300">Padam Talao</p>
+</div>
+</div>
+<div class="snap-start flex-shrink-0 w-80 md:w-96 relative group rounded-xl overflow-hidden aspect-[3/4]">
+<img alt="Ranthambore Fort" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNODjb7f2yZAnndeFFMFL0tx2nNkB8KSzVLUsl22USVBDgh5eSF-ydcXXYLHftjC63qyKburPbZp39W0yQ7pZp_YeKyIchMIqYMNaU-zklTJn59jyywIDGh-hGLm4mqzMNMS6i4cASd7loBNmapruabxDjgd1eF4nWqktnHt2SuEzej5hee35-6Hi_zd7SF870WYJlqd2QNfUhapnjpIVgWFMa6UkM4ghS3iPcoV_0Ze7TdUaPPIE6qGPokXsNU-JCHuOdojESmMbF"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-6 left-6">
+<p class="text-lg font-display font-semibold">Ancient Ruins</p>
+<p class="text-sm text-gray-300">Fort Entrance</p>
+</div>
+</div>
+<div class="snap-start flex-shrink-0 w-80 md:w-96 relative group rounded-xl overflow-hidden aspect-[3/4]">
+<img alt="Peacock" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzSLS44ySng6mLhoriKrNnSi2YX6aJyoq54MjMxPivJcUvPNB7OnK3gHlZA-b55PYgA6VCgoV3Qf8xS14sXGN6DJgnIfwqZNuctNhHfvDjhdSf0iHumVLQBE78MXYuFFSg7dKpKQevInt7Wbt0MieI8kMdBeHLLAnf82fH2XtIvY5jBy-kVABmTdbW-lhLlDbFXB6YSDKMNqezkQr8vv1GKnBGefvpELZDnk1nlYtEZzrJ_vTr_TZJrDt5ERtBHVFu_7oKbvlTQprG"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-6 left-6">
+<p class="text-lg font-display font-semibold">Vibrant Life</p>
+<p class="text-sm text-gray-300">Lakeside</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-background-light dark:bg-background-dark border-t border-gray-200 dark:border-stone-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12">
+<div>
+<span class="text-primary font-bold tracking-widest uppercase text-sm mb-2 block">Our Journal</span>
+<h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">Latest News &amp; Stories</h2>
+</div>
+<a class="hidden md:inline-flex items-center text-primary font-medium hover:text-primary-hover transition-colors mt-4 md:mt-0" href="#">
+                View All Articles <span class="material-icons ml-2 text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<article class="flex flex-col bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group border border-gray-100 dark:border-stone-700">
+<div class="h-56 overflow-hidden relative">
+<img alt="Tiger Conservation" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE9ClS_9oyoWoGtG9Lg_2BuKaty0crgW2Mlxa7ZFfpEU5fDLzrCa43EFj1gVvRkAe34rcrs3ZzbyF6GLZ5jsUEFNUGa2wM2n5qrjwziqH9pVjh_GA2NL5qmCDM3OF_VXHcIPC88PJ2n66Nlksu_7RsD_qEG1v3v2D6Obht5rWIs-VKse0Pjdi-7iYUYMHxXsJXeehfB0vLmfgweRWGYl56g-jzBmbnUMTftYI_Kw_gFCNVV9-GQvv7fY_j9vbSi8kJ_4kStSuiLs5d"/>
+<div class="absolute top-4 left-4">
+<span class="bg-forest-green text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Conservation</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center text-xs text-gray-500 dark:text-gray-400 mb-3 space-x-2">
+<span class="flex items-center"><span class="material-icons text-[14px] mr-1">calendar_today</span> Oct 15, 2023</span>
+<span>•</span>
+<span>5 min read</span>
+</div>
+<h3 class="font-display text-xl font-bold text-gray-900 dark:text-white mb-3 group-hover:text-primary transition-colors">
+<a href="#">The Success of Project Tiger in Ranthambore</a>
+</h3>
+<p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-4 flex-grow">
+                        Discover how sustained conservation efforts have led to a thriving tiger population in the reserve over the last decade.
+                    </p>
+<a class="inline-flex items-center text-sm font-semibold text-primary uppercase tracking-wider group/link" href="#">
+                        Read More 
+                        <span class="material-icons text-sm ml-1 transform group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</article>
+<article class="flex flex-col bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group border border-gray-100 dark:border-stone-700">
+<div class="h-56 overflow-hidden relative">
+<img alt="Safari Updates" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU5mleJudkCNBjERZKFhnrYV8V3DuBXADm9QB5cKAIkvMPZdMQCF75XDZEERuqIiWzXx2hq0XMMISqVL51da2IymfmhF6TmakmHtsJmfW1O2gyt67zB7lIqi3Sfq6txsDgnrQwiUtRydlBfsLpfnP8_G4v4z_qlNHGORtq1VEbVIxRg5urCTfteAxvganJpeVkfTVR-Qgk9aJvbIK2i9oRcr4IPI0HUjUDeevdUYCeAQmQDDUg5SRpU9Svj68D7WLvOJ1Vo4M6edoR"/>
+<div class="absolute top-4 left-4">
+<span class="bg-primary text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Update</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center text-xs text-gray-500 dark:text-gray-400 mb-3 space-x-2">
+<span class="flex items-center"><span class="material-icons text-[14px] mr-1">calendar_today</span> Nov 02, 2023</span>
+<span>•</span>
+<span>3 min read</span>
+</div>
+<h3 class="font-display text-xl font-bold text-gray-900 dark:text-white mb-3 group-hover:text-primary transition-colors">
+<a href="#">Zone 6 &amp; 10 Sighting Reports</a>
+</h3>
+<p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-4 flex-grow">
+                        Recent weeks have shown exceptional leopard activity in Zone 6 and tiger sightings near the waterholes of Zone 10.
+                    </p>
+<a class="inline-flex items-center text-sm font-semibold text-primary uppercase tracking-wider group/link" href="#">
+                        Read More 
+                        <span class="material-icons text-sm ml-1 transform group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</article>
+<article class="flex flex-col bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group border border-gray-100 dark:border-stone-700">
+<div class="h-56 overflow-hidden relative">
+<img alt="Travel Guide" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8hAWzykG3ESlDThlJA0wM1toxpHz3E0BKK-7csovG7c5GRvJYCxsSRd0kjR-iLAwsdcCtfc7u0eQJCgRFdsJXVMZ8GWVoKzD4pTr9lFLM-iQar9J4cK2v-zl6mlkKWYwP6-hjawogeYNDqRbi9e7cEkiqx7hNIWJoKKqF7kmuviHRFliR8J6rPqmZq4yqBjcx4pvv7v7azo7VSDpX37Aw8flfuIm5ndw42d8AUzL_xah5Ye4VLS1xw2jQTE6Qx64KU59-2RsmVkk9"/>
+<div class="absolute top-4 left-4">
+<span class="bg-stone-800 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Travel</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center text-xs text-gray-500 dark:text-gray-400 mb-3 space-x-2">
+<span class="flex items-center"><span class="material-icons text-[14px] mr-1">calendar_today</span> Nov 10, 2023</span>
+<span>•</span>
+<span>6 min read</span>
+</div>
+<h3 class="font-display text-xl font-bold text-gray-900 dark:text-white mb-3 group-hover:text-primary transition-colors">
+<a href="#">Winter Safari: What to Pack?</a>
+</h3>
+<p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-4 flex-grow">
+                        As temperatures drop, preparing for early morning safaris is crucial. Here is our essential packing list for the winter season.
+                    </p>
+<a class="inline-flex items-center text-sm font-semibold text-primary uppercase tracking-wider group/link" href="#">
+                        Read More 
+                        <span class="material-icons text-sm ml-1 transform group-hover/link:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+<div class="mt-8 md:hidden text-center">
+<a class="inline-flex items-center text-primary font-medium hover:text-primary-hover transition-colors" href="#">
+                View All Articles <span class="material-icons ml-2 text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<section class="py-16 bg-background-light dark:bg-background-dark">
+<div class="max-w-3xl mx-auto px-4">
+<div class="text-center mb-10">
+<h2 class="font-display text-3xl font-bold text-gray-900 dark:text-white">Frequently Asked Questions</h2>
+<div class="h-1 w-20 bg-primary mx-auto mt-4 rounded-full"></div>
+</div>
+<div class="space-y-4">
+<details class="group bg-white dark:bg-surface-dark rounded-lg shadow-sm border border-gray-200 dark:border-stone-700 overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-gray-900 dark:text-gray-100 hover:bg-gray-50 dark:hover:bg-stone-700 transition-colors">
+<span>Where is Ranthambore National Park located?</span>
+<span class="transition group-open:rotate-180">
+<span class="material-icons text-primary">expand_more</span>
+</span>
+</summary>
+<div class="text-gray-600 dark:text-gray-400 p-5 pt-0 border-t border-gray-100 dark:border-stone-700 mt-2 leading-relaxed">
+                        Ranthambore National Park is located in the Sawai Madhopur district of southeastern Rajasthan, which is about 130 km from Jaipur.
+                    </div>
+</details>
+<details class="group bg-white dark:bg-surface-dark rounded-lg shadow-sm border border-gray-200 dark:border-stone-700 overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-gray-900 dark:text-gray-100 hover:bg-gray-50 dark:hover:bg-stone-700 transition-colors">
+<span>When is the best time to visit?</span>
+<span class="transition group-open:rotate-180">
+<span class="material-icons text-primary">expand_more</span>
+</span>
+</summary>
+<div class="text-gray-600 dark:text-gray-400 p-5 pt-0 border-t border-gray-100 dark:border-stone-700 mt-2 leading-relaxed">
+                        The park is open from October to June. The best time for tiger sightings is typically between March and May when the vegetation is dry and tigers gather at water holes.
+                    </div>
+</details>
+<details class="group bg-white dark:bg-surface-dark rounded-lg shadow-sm border border-gray-200 dark:border-stone-700 overflow-hidden">
+<summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-gray-900 dark:text-gray-100 hover:bg-gray-50 dark:hover:bg-stone-700 transition-colors">
+<span>Which zone is best for tiger sighting?</span>
+<span class="transition group-open:rotate-180">
+<span class="material-icons text-primary">expand_more</span>
+</span>
+</summary>
+<div class="text-gray-600 dark:text-gray-400 p-5 pt-0 border-t border-gray-100 dark:border-stone-700 mt-2 leading-relaxed">
+                        Zones 1 to 5 are generally considered the core zones and often have higher tiger sighting probabilities, but sightings are possible in all 10 zones.
+                    </div>
+</details>
+</div>
+</div>
+</section>
+<footer class="bg-surface-dark text-white pt-16 pb-8 border-t border-stone-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+<div>
+<h3 class="font-display text-2xl font-bold text-primary mb-4">Jungle Safari India</h3>
+<p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        "This is not an official website of Ranthambore National Park". This is a Registered under the Private Travel Agency name Jungle Safari India.
+                    </p>
+<div class="flex space-x-4">
+<a class="w-8 h-8 rounded-full bg-stone-700 flex items-center justify-center hover:bg-primary transition-colors" href="#"><span class="text-sm">FB</span></a>
+<a class="w-8 h-8 rounded-full bg-stone-700 flex items-center justify-center hover:bg-primary transition-colors" href="#"><span class="text-sm">TW</span></a>
+<a class="w-8 h-8 rounded-full bg-stone-700 flex items-center justify-center hover:bg-primary transition-colors" href="#"><span class="text-sm">IG</span></a>
+</div>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-4 text-white">Useful Links</h4>
+<ul class="space-y-2 text-gray-400 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Home</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Safari Booking</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Chambal Safari Booking</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Hotel Booking</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Terms &amp; Condition</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-4 text-white">Quick Links</h4>
+<ul class="space-y-2 text-gray-400 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Cancellation Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">How To Reach</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Do's and Don'ts</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-semibold mb-4 text-white">Contact Us</h4>
+<div class="space-y-3 text-gray-400 text-sm">
+<p class="flex items-start gap-2">
+<span class="material-icons text-primary text-sm mt-1">location_on</span>
+                            A-2 Second Floor Ganesh Nagar, Pandav Nagar, Delhi 110092
+                        </p>
+<p class="flex items-center gap-2">
+<span class="material-icons text-primary text-sm">phone</span>
+                            +91 9971965629
+                        </p>
+<p class="flex items-center gap-2">
+<span class="material-icons text-primary text-sm">email</span>
+                            contact@ranthambore.in
+                        </p>
+</div>
+</div>
+</div>
+<div class="border-t border-stone-800 pt-8 text-center">
+<p class="text-gray-500 text-sm">
+                    © 2024 www.ranthamboretigerreserve.in | Private safari booking facilitation site. Not the official website of the Rajasthan Forest Department.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>
